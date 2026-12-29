@@ -1,0 +1,147 @@
+{
+ "$h^{\\mathrm{FF}}$, best single search": {
+  "solved": 399,
+  "score": 41.2,
+  "lost": 74,
+  "gained": 0,
+  "against_lama": [
+   14,
+   209
+  ],
+  "p": 9.038288334214226e-46
+ },
+ "insured, $\\lambda=.5$, alternation as guest": {
+  "solved": 403,
+  "score": 41.4,
+  "lost": 72,
+  "gained": 2,
+  "against_lama": [
+   19,
+   210
+  ],
+  "p": 6.672370843527589e-42
+ },
+ "LAMA": {
+  "solved": 594,
+  "score": 61.3,
+  "lost": 39,
+  "gained": 160,
+  "against_lama": [
+   0,
+   0
+  ],
+  "p": 1.0
+ },
+ "LAMA as guest, $\\lambda=.1$": {
+  "solved": 602,
+  "score": 62.1,
+  "lost": 31,
+  "gained": 160,
+  "against_lama": [
+   9,
+   1
+  ],
+  "p": 0.021484375
+ },
+ "LAMA as guest, $\\lambda=.25$": {
+  "solved": 593,
+  "score": 60.9,
+  "lost": 31,
+  "gained": 151,
+  "against_lama": [
+   11,
+   12
+  ],
+  "p": 1.0
+ },
+ "LAMA as guest, $\\lambda=.5$": {
+  "solved": 579,
+  "score": 59.5,
+  "lost": 27,
+  "gained": 133,
+  "against_lama": [
+   16,
+   31
+  ],
+  "p": 0.03998605682605215
+ },
+ "LAMA as guest, $\\lambda=.75$": {
+  "solved": 563,
+  "score": 57.8,
+  "lost": 33,
+  "gained": 123,
+  "against_lama": [
+   20,
+   51
+  ],
+  "p": 0.000303163413558493
+ },
+ "best of LAMA and the four, chosen afterwards": {
+  "solved": 633,
+  "score": 65.7,
+  "lost": 0,
+  "gained": 160,
+  "against_lama": [
+   39,
+   0
+  ],
+  "p": 3.637978807091713e-12
+ },
+ "lost_by_domain": {
+  "citycar-sat14-adl": 6,
+  "airport": 4,
+  "maintenance-sat14-adl": 4,
+  "spider-sat18-strips": 4,
+  "philosophers": 4,
+  "recharging-robots-sat23-adl": 3,
+  "sokoban-sat11-strips": 3,
+  "thoughtful-sat14-strips": 2,
+  "caldera-sat18-adl": 1,
+  "pegsol-sat11-strips": 1,
+  "pegsol-08-strips": 1,
+  "organic-synthesis-split-sat18-strips": 1,
+  "nurikabe-sat18-adl": 1,
+  "floortile-sat11-strips": 1,
+  "ricochet-robots-sat23-adl": 1,
+  "sokoban-sat08-strips": 1,
+  "termes-sat18-strips": 1
+ },
+ "guarantee": {
+  "0.1": {
+   "inside": 350,
+   "of_them_lost_by_lama": 9
+  },
+  "0.25": {
+   "inside": 379,
+   "of_them_lost_by_lama": 11
+  },
+  "0.5": {
+   "inside": 395,
+   "of_them_lost_by_lama": 16
+  },
+  "0.75": {
+   "inside": 410,
+   "of_them_lost_by_lama": 20
+  }
+ },
+ "by_search_time": {
+  "lama": 613,
+  "setup_beyond_limit": 19,
+  "lost": 38,
+  "either": 651
+ },
+ "setup": {
+  "median": 0.079453,
+  "largest": 63.262906
+ },
+ "codes": {
+  "0": 613,
+  "12": 207,
+  "-9": 4,
+  "11": 3
+ },
+ "lost_quick": {
+  "best_under_1s": 9,
+  "median_time_best": 4.882426
+ }
+}

@@ -1,0 +1,34 @@
+"""Automatically generated projection heuristics on IPC tasks: results/pdb_{main,fresh}.jsonl -> tables/projections.tex, results/numbers_pdb.json. usage: analyse_pdb.py [partial]
+With POOL=written in the environment: the heuristics written by a language model, results/written_*.jsonl -> tables/written.tex, results/numbers_written.json"""
+import sys, os, json, numpy as np, pandas as pd
+from scipy.stats import binomtest
+H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); K = 4; POOL = os.environ.get('POOL', 'pdb'); S = [f'pdb{i}' for i in (1, 2, 3, 4)] if POOL == 'pdb' else [f'wr{i}' for i in range(4)]; A = ['alt', 'slices', 'ind_t', 'ins_t0.5', 'ins_t0.75']; N = {}; Z = []; Q = ['ff', 'add', 'cg', 'cea']; part = len(sys.argv) > 1
+def load(s):
+    d = pd.DataFrame([json.loads(l) for l in open(f'{H}/results/{POOL}_{s}.jsonl')]); d['id'] = d.dom + '/' + d.task; d = d.drop_duplicates(['id', 'cfg'], keep='last'); d['err'] = d['err'].fillna('') if 'err' in d else ''; un = d.code == 34; assert d[un].err.str.contains('unsupported').all() and d.groupby('id').code.agg(lambda c: (c == 34).mean()).isin([0, 1]).all(); bad = d[~d.code.isin([0, 12, 22, 23, 11, 34])]; sup = d[~un]; N[s] = dict(supported=int(sup.id.nunique()), supported_domains=int(sup.dom.nunique()), conditional_effects=int(d[un & d.err.str.contains('conditional effects')].id.nunique()), overhead={c: [round(float(v), 2) for v in g.quantile([.5, .95, 1.])] for c, g in (sup.wall - sup.time).groupby(sup.cfg)}, codes={str(k): int(v) for k, v in d.code.value_counts().items()}, other=bad[['id', 'cfg', 'code']].values.tolist()[:20]); ok = d.solved & (d.time <= 30); d.loc[~ok, ['time', 'exp', 'length']] = np.nan
+    t, n = (d.pivot(index='id', columns='cfg', values=v) for v in ('time', 'exp')); k = d.groupby('id').cfg.nunique() == 8; assert part or k.all(); return t[k], n[k]
+def parts(f, S, ids):  # why alternation wins or loses: tasks gained and lost, and the cost of an expansion against that of the fastest single search
+    d = pd.DataFrame([json.loads(l) for l in open(f'{H}/results/{f}.jsonl')]); d['id'] = d.dom + '/' + d.task; d = d.drop_duplicates(['id', 'cfg'], keep='last'); d.loc[~(d.solved & (d.time <= 30)), ['time', 'exp']] = np.nan; t, n = (d.pivot(index='id', columns='cfg', values=v) for v in ('time', 'exp'))
+    if ids is not None: t, n = t.loc[ids], n.loc[ids]
+    b = t[S].min(axis=1); w = t[S].dropna(how='all').idxmin(axis=1); nb = pd.Series({i: n.at[i, c] for i, c in w.items()}).reindex(t.index); a, u, sl = t.alt.notna(), b.notna(), K * b <= 30; m = a & (b > .1); q = lambda v: round(float(v[m].median()), 2)
+    return dict(tasks=len(t), alt=int(a.sum()), any_single=int(u.sum()), slices=int(sl.sum()), gained=int((a & ~u).sum()), lost=int((u & ~a).sum()), slices_lost=int((u & ~sl).sum()), n=int(m.sum()), time=q(t.alt / b), exp=q(n.alt / nb), time_per_exp=q(t.alt / b * nb / n.alt))
+def duel(o, a, b): x, y = int((o[a] & ~o[b]).sum()), int((o[b] & ~o[a]).sum()); return [x, y, float(f'{binomtest(x, x + y).pvalue:.2g}') if x + y else 1.]
+def row(t, n, s=None):
+    t = t.copy(); t['oracle'] = t[S].min(axis=1); t['slices'] = (K * t.oracle).where(K * t.oracle <= 30); o = t.notna(); u = o.oracle; dom = t.index.str.split('/').str[0]; b = n[S].min(axis=1); r = dict(tasks=len(t), domains=int(dom.nunique()))
+    for c in S + A + ['oracle']:
+        r[c] = dict(solved=int(o[c].sum()), score=round(float(o[c].groupby(dom).mean().sum()), 1), lost=int((u & ~o[c]).sum()), gained=int((o[c] & ~u).sum()))
+        if c in n: q = (n[c] / b).dropna(); r[c] |= dict(n=len(q), med=round(float(q.median()), 2), p90=round(float(q.quantile(.9)), 2), p95=round(float(q.quantile(.95)), 2), over2=round(float((q > 2).mean()), 3), over4=round(float((q > 4).mean()), 3), max=round(float(q.max()), 1))
+        if c in t and c not in ('oracle', 'slices'): q = (t[c] / t.oracle)[t.oracle > .1].dropna(); r[c]['time_med'] = round(float(q.median()), 2)
+    r['pairs'] = {f'{x}|{y}': duel(o, x, y) for x, y in (('ins_t0.5', 'alt'), ('ins_t0.75', 'alt'), ('ind_t', 'alt'), ('ins_t0.5', 'slices'), ('ins_t0.75', 'slices'), ('ind_t', 'slices'), ('alt', 'slices'), ('ins_t0.5', 'ind_t'), *((a, max(S, key=lambda c: r[c]['solved'])) for a in A))}; w = pd.DataFrame({c: n[c] / b for c in ('alt', 'ind_t')}).dropna(); r['worst_domains_alt'] = {k: [round(float(v), 2), int(m)] for k, v, m in sorted(((k, g.alt.median(), len(g)) for k, g in w.groupby(w.index.str.split('/').str[0]) if len(g) >= 3), key=lambda z: -z[1])[:8]}
+    for c, l in (('ins_t0.5', .5), ('ins_t0.75', .75), ('ind_t', 1.)): B = np.minimum(t.alt.fillna(np.inf) / (1 - l) if l < 1 else np.inf, K * t.oracle.fillna(np.inf) / l); q = (t[c] / B)[(B >= 1) & np.isfinite(B)].dropna(); r[c]['bound'] = dict(n=len(q), p95=round(float(q.quantile(.95)), 2), max=round(float(q.max()), 2), promised_unsolved=int((t[c].isna() & (B <= 30)).sum()), promised=int((B <= 30).sum()))
+    for l in (.5, .75): B = np.minimum(t.alt.fillna(np.inf) / (1 - l), K * t.oracle.fillna(np.inf) / l) <= 30; i = o[f'ins_t{l}']; r[f'portfolio_{l}'] = dict(insured=int(i.sum()), portfolio=int(B.sum()), only=[int((i & ~B).sum()), int((B & ~i).sum())]); m = o['alt'] & ~i; r[f'missed_{l}'] = dict(n=int(m.sum()), inside_guarantee=int((m & B).sum()))
+    return r
+for s in ('main', 'fresh'):
+    if os.path.exists(f'{H}/results/{POOL}_{s}.jsonl'): Z.append(load(s)); N[s] |= row(*Z[-1]); I = sorted({r['dom'] + '/' + r['task'] for r in map(json.loads, open(f'{H}/results/{POOL}_{s}.jsonl')) if r['code'] != 34}); N[s]['parts'] = dict(projections=parts(f'{POOL}_{s}', S, I), table1=parts(dict(main='second', fresh='fresh')[s], Q, None), table1_same_tasks=parts(dict(main='second', fresh='fresh')[s], Q, I))
+if len(Z) == 2: N['both'] = row(*(pd.concat([a, b]) for a, b in zip(*Z)))
+L = []
+for c, nm in (('best', 'best single search'), ('alt', 'alternation'), ('slices', 'equal time slices'), ('ind_t', 'separate lanes, shared states'), ('ins_t0.5', r'insured, $\lambda=.5$'), ('ins_t0.75', r'insured, $\lambda=.75$'), ('oracle', 'best of the four, chosen afterwards')):
+    x = nm
+    for s in ('main', 'fresh'): r = N.get(s, N['main']); r = r[max(S, key=lambda k: r[k]['solved']) if c == 'best' else c]; x += f" & {r['solved']} & {r['lost']} & {r['gained']} & " + (f"{r['med']:.2f} & {r['p95']:.2f}" if 'med' in r else '-- & --')
+    L.append(x + r'\\')
+print(json.dumps(N, indent=None))
+if not part: open(f'{H}/tables/{dict(pdb='projections').get(POOL, POOL)}.tex', 'w', newline='\n').write('\\begin{tabular}{lrrrrrrrrrr}\n\\toprule\n& \\multicolumn{5}{c}{first sample} & \\multicolumn{5}{c}{fresh tasks}\\\\\\cmidrule(lr){2-6}\\cmidrule(lr){7-11}\nsearch & solved & lost & gained & median & 95\\% & solved & lost & gained & median & 95\\%\\\\\\midrule\n' + '\n'.join(L) + '\n\\bottomrule\n\\end{tabular}\n'); json.dump(N, open(f'{H}/results/numbers_{POOL}.json', 'w'), indent=1)

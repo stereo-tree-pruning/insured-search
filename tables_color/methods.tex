@@ -1,0 +1,27 @@
+{\tabstyle
+\begin{tabular}{lrrrrrrr}
+\toprule
+\rowcolor{tabhead}& & domain & \multicolumn{2}{c}{against the four} & \multicolumn{3}{c}{expansions / best single}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+\rowcolor{tabhead}search & solved & score & lost & gained & median & 95\% & above $K$\\
+\midrule
+$h^{\mathrm{FF}}$ & 185 & 40.9 & 48 & 0 & 1.00 & 14.04 & 31\\
+\rowcolor{tabzebra}$h^{\mathrm{add}}$ & 204 & 46.1 & 29 & 0 & 1.00 & 12.29 & 33\\
+$h^{\mathrm{CG}}$ & 195 & 42.8 & 38 & 0 & 1.00 & 104 & 45\\
+\rowcolor{tabzebra}$h^{\mathrm{cea}}$ & 193 & 42.5 & 40 & 0 & 1.00 & 5.83 & 18\\
+\midrule
+alternation & 192 & 42.1 & 49 & 8 & 1.09 & 3.16 & 5\\
+\rowcolor{tabzebra}sum of the four & 169 & 36.8 & 65 & 1 & 1.13 & 8.64 & 20\\
+alternation + type-based list & 189 & 41.7 & 53 & \best{9} & 1.33 & 3.86 & 8\\
+\rowcolor{tabzebra}Thompson sampling over lists & 198 & 44.0 & 39 & 4 & 1.06 & 2.98 & 7\\
+\midrule
+equal time slices & 211 & 46.5 & \best{22} & 0 & -- & -- & --\\
+\rowcolor{tabzebra}separate lanes, shared states & 210 & 46.4 & 23 & 0 & 2.14 & 9.48 & 34\\
+\rowcolor{tabours}insured, $\lambda=.25$ & 206 & 45.4 & 33 & 6 & 1.80 & 7.77 & 30\\
+\rowcolor{tabours}insured, $\lambda=.5$ & 209 & 46.0 & 29 & 5 & 2.22 & 8.49 & 36\\
+\rowcolor{tabours}insured, $\lambda=.75$ & \best{214} & \best{47.3} & \best{22} & 3 & 2.12 & 9.02 & 34\\
+\rowcolor{tabours}insured, $\lambda=.5$, by expansions & 195 & 42.9 & 43 & 5 & 1.70 & 4.74 & 17\\
+\midrule
+best of the four, chosen afterwards & 233 & 52.6 & 0 & 0 & -- & -- & --\\
+\bottomrule
+\end{tabular}}%

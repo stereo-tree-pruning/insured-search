@@ -1,0 +1,189 @@
+{
+ "fresh": {
+  "hand-made, four": {
+   "alt": 394,
+   "slices": 418,
+   "ins": 403,
+   "alt_behind": [
+    24,
+    5.7
+   ],
+   "slices_behind": [
+    0,
+    0.0
+   ],
+   "ins_behind": [
+    15,
+    3.6
+   ]
+  },
+  "hand-made, seven": {
+   "alt": 409,
+   "slices": 482,
+   "ins": 469,
+   "alt_behind": [
+    73,
+    15.1
+   ],
+   "slices_behind": [
+    0,
+    0.0
+   ],
+   "ins_behind": [
+    13,
+    2.7
+   ]
+  },
+  "hand-made, four, preferred operators": {
+   "alt": 370,
+   "slices": 443,
+   "ins": 437,
+   "alt_behind": [
+    73,
+    16.5
+   ],
+   "slices_behind": [
+    0,
+    0.0
+   ],
+   "ins_behind": [
+    6,
+    1.4
+   ]
+  },
+  "random projections, four": {
+   "alt": 181,
+   "slices": 158,
+   "ins": 174,
+   "alt_behind": [
+    0,
+    0.0
+   ],
+   "slices_behind": [
+    23,
+    12.7
+   ],
+   "ins_behind": [
+    7,
+    3.9
+   ]
+  },
+  "written by a language model, four": {
+   "alt": 128,
+   "slices": 127,
+   "ins": 129,
+   "alt_behind": [
+    0,
+    0.0
+   ],
+   "slices_behind": [
+    1,
+    0.8
+   ],
+   "ins_behind": [
+    -1,
+    -0.8
+   ]
+  }
+ },
+ "first": {
+  "hand-made, four": {
+   "alt": 208,
+   "slices": 221,
+   "ins": 220,
+   "alt_behind": [
+    13,
+    5.9
+   ],
+   "slices_behind": [
+    0,
+    0.0
+   ],
+   "ins_behind": [
+    1,
+    0.5
+   ]
+  },
+  "hand-made, seven": {
+   "alt": 208,
+   "slices": 242,
+   "ins": 238,
+   "alt_behind": [
+    34,
+    14.0
+   ],
+   "slices_behind": [
+    0,
+    0.0
+   ],
+   "ins_behind": [
+    4,
+    1.7
+   ]
+  },
+  "random projections, four": {
+   "alt": 98,
+   "slices": 90,
+   "ins": 96,
+   "alt_behind": [
+    0,
+    0.0
+   ],
+   "slices_behind": [
+    8,
+    8.2
+   ],
+   "ins_behind": [
+    2,
+    2.0
+   ]
+  },
+  "written by a language model, four": {
+   "alt": 61,
+   "slices": 64,
+   "ins": 65,
+   "alt_behind": [
+    3,
+    4.7
+   ],
+   "slices_behind": [
+    0,
+    0.0
+   ],
+   "ins_behind": [
+    -1,
+    -1.6
+   ]
+  }
+ },
+ "worst": {
+  "fresh": {
+   "alt": [
+    73,
+    16.5
+   ],
+   "slices": [
+    23,
+    12.7
+   ],
+   "ins": [
+    15,
+    3.9
+   ]
+  },
+  "first": {
+   "alt": [
+    34,
+    14.0
+   ],
+   "slices": [
+    8,
+    8.2
+   ],
+   "ins": [
+    4,
+    2.0
+   ]
+  }
+ }
+}

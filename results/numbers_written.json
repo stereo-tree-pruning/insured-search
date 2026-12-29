@@ -1,0 +1,1006 @@
+{
+ "main": {
+  "supported": 78,
+  "supported_domains": 16,
+  "conditional_effects": 0,
+  "overhead": {
+   "alt": [
+    0.07,
+    1.52,
+    2.96
+   ],
+   "ind_t": [
+    0.05,
+    1.51,
+    3.06
+   ],
+   "ins_t0.5": [
+    0.05,
+    1.44,
+    3.06
+   ],
+   "ins_t0.75": [
+    0.05,
+    1.5,
+    3.0
+   ],
+   "wr0": [
+    0.05,
+    1.16,
+    2.07
+   ],
+   "wr1": [
+    0.04,
+    0.94,
+    1.88
+   ],
+   "wr2": [
+    0.04,
+    0.94,
+    1.88
+   ],
+   "wr3": [
+    0.05,
+    1.05,
+    2.08
+   ]
+  },
+  "codes": {
+   "0": 462,
+   "12": 162
+  },
+  "other": [],
+  "tasks": 78,
+  "domains": 16,
+  "wr0": {
+   "solved": 53,
+   "score": 10.8,
+   "lost": 17,
+   "gained": 0,
+   "n": 53,
+   "med": 1.57,
+   "p90": 55.3,
+   "p95": 286.49,
+   "over2": 0.453,
+   "over4": 0.283,
+   "max": 4481.4,
+   "time_med": 1.3
+  },
+  "wr1": {
+   "solved": 59,
+   "score": 12.1,
+   "lost": 11,
+   "gained": 0,
+   "n": 59,
+   "med": 1.01,
+   "p90": 2.99,
+   "p95": 9.08,
+   "over2": 0.203,
+   "over4": 0.085,
+   "max": 221.7,
+   "time_med": 1.0
+  },
+  "wr2": {
+   "solved": 52,
+   "score": 10.6,
+   "lost": 18,
+   "gained": 0,
+   "n": 52,
+   "med": 1.12,
+   "p90": 79.58,
+   "p95": 212.46,
+   "over2": 0.327,
+   "over4": 0.231,
+   "max": 792.0,
+   "time_med": 1.2
+  },
+  "wr3": {
+   "solved": 43,
+   "score": 8.8,
+   "lost": 27,
+   "gained": 0,
+   "n": 43,
+   "med": 1.0,
+   "p90": 38.74,
+   "p95": 118.94,
+   "over2": 0.256,
+   "over4": 0.163,
+   "max": 6641.1,
+   "time_med": 9.23
+  },
+  "alt": {
+   "solved": 61,
+   "score": 12.6,
+   "lost": 9,
+   "gained": 0,
+   "n": 61,
+   "med": 1.31,
+   "p90": 2.63,
+   "p95": 2.9,
+   "over2": 0.148,
+   "over4": 0.033,
+   "max": 2483.8,
+   "time_med": 4.07
+  },
+  "slices": {
+   "solved": 64,
+   "score": 13.1,
+   "lost": 6,
+   "gained": 0
+  },
+  "ind_t": {
+   "solved": 65,
+   "score": 13.3,
+   "lost": 5,
+   "gained": 0,
+   "n": 65,
+   "med": 3.34,
+   "p90": 10.89,
+   "p95": 56.86,
+   "over2": 0.877,
+   "over4": 0.338,
+   "max": 775.5,
+   "time_med": 4.16,
+   "bound": {
+    "n": 13,
+    "p95": 1.2,
+    "max": 1.29,
+    "promised_unsolved": 0,
+    "promised": 64
+   }
+  },
+  "ins_t0.5": {
+   "solved": 65,
+   "score": 13.3,
+   "lost": 5,
+   "gained": 0,
+   "n": 65,
+   "med": 3.43,
+   "p90": 11.47,
+   "p95": 47.95,
+   "over2": 0.815,
+   "over4": 0.431,
+   "max": 798.6,
+   "time_med": 6.25,
+   "bound": {
+    "n": 16,
+    "p95": 1.04,
+    "max": 1.09,
+    "promised_unsolved": 0,
+    "promised": 64
+   }
+  },
+  "ins_t0.75": {
+   "solved": 64,
+   "score": 13.1,
+   "lost": 6,
+   "gained": 0,
+   "n": 64,
+   "med": 3.36,
+   "p90": 11.13,
+   "p95": 68.09,
+   "over2": 0.859,
+   "over4": 0.375,
+   "max": 832.5,
+   "time_med": 5.0,
+   "bound": {
+    "n": 13,
+    "p95": 1.1,
+    "max": 1.14,
+    "promised_unsolved": 0,
+    "promised": 64
+   }
+  },
+  "oracle": {
+   "solved": 70,
+   "score": 14.4,
+   "lost": 0,
+   "gained": 0
+  },
+  "pairs": {
+   "ins_t0.5|alt": [
+    4,
+    0,
+    0.12
+   ],
+   "ins_t0.75|alt": [
+    4,
+    1,
+    0.38
+   ],
+   "ind_t|alt": [
+    5,
+    1,
+    0.22
+   ],
+   "ins_t0.5|slices": [
+    1,
+    0,
+    1.0
+   ],
+   "ins_t0.75|slices": [
+    0,
+    0,
+    1.0
+   ],
+   "ind_t|slices": [
+    1,
+    0,
+    1.0
+   ],
+   "alt|slices": [
+    1,
+    4,
+    0.38
+   ],
+   "ins_t0.5|ind_t": [
+    1,
+    1,
+    1.0
+   ],
+   "alt|wr1": [
+    5,
+    3,
+    0.73
+   ],
+   "slices|wr1": [
+    8,
+    3,
+    0.23
+   ],
+   "ind_t|wr1": [
+    8,
+    2,
+    0.11
+   ],
+   "ins_t0.5|wr1": [
+    9,
+    3,
+    0.15
+   ],
+   "ins_t0.75|wr1": [
+    8,
+    3,
+    0.23
+   ]
+  },
+  "worst_domains_alt": {
+   "childsnack-sat14-strips": [
+    2.16,
+    5
+   ],
+   "transport-sat11-strips": [
+    1.98,
+    4
+   ],
+   "sokoban-sat11-strips": [
+    1.72,
+    3
+   ],
+   "miconic": [
+    1.66,
+    5
+   ],
+   "driverlog": [
+    1.53,
+    3
+   ],
+   "blocks": [
+    1.36,
+    5
+   ],
+   "gripper": [
+    1.31,
+    5
+   ],
+   "satellite": [
+    1.17,
+    4
+   ]
+  },
+  "portfolio_0.5": {
+   "insured": 65,
+   "portfolio": 64,
+   "only": [
+    1,
+    0
+   ]
+  },
+  "missed_0.5": {
+   "n": 0,
+   "inside_guarantee": 0
+  },
+  "portfolio_0.75": {
+   "insured": 64,
+   "portfolio": 64,
+   "only": [
+    0,
+    0
+   ]
+  },
+  "missed_0.75": {
+   "n": 1,
+   "inside_guarantee": 0
+  },
+  "parts": {
+   "projections": {
+    "tasks": 78,
+    "alt": 61,
+    "any_single": 70,
+    "slices": 64,
+    "gained": 0,
+    "lost": 9,
+    "slices_lost": 6,
+    "n": 17,
+    "time": 4.07,
+    "exp": 1.25,
+    "time_per_exp": 3.72
+   },
+   "table1": {
+    "tasks": 389,
+    "alt": 208,
+    "any_single": 242,
+    "slices": 221,
+    "gained": 9,
+    "lost": 43,
+    "slices_lost": 21,
+    "n": 67,
+    "time": 6.49,
+    "exp": 1.04,
+    "time_per_exp": 6.24
+   },
+   "table1_same_tasks": {
+    "tasks": 78,
+    "alt": 45,
+    "any_single": 54,
+    "slices": 49,
+    "gained": 1,
+    "lost": 10,
+    "slices_lost": 5,
+    "n": 12,
+    "time": 7.15,
+    "exp": 1.18,
+    "time_per_exp": 5.87
+   }
+  }
+ },
+ "fresh": {
+  "supported": 160,
+  "supported_domains": 16,
+  "conditional_effects": 0,
+  "overhead": {
+   "alt": [
+    0.07,
+    2.38,
+    8.75
+   ],
+   "ind_t": [
+    0.06,
+    2.6,
+    8.93
+   ],
+   "ins_t0.5": [
+    0.06,
+    2.44,
+    9.2
+   ],
+   "ins_t0.75": [
+    0.05,
+    2.38,
+    8.83
+   ],
+   "wr0": [
+    0.06,
+    1.37,
+    4.98
+   ],
+   "wr1": [
+    0.04,
+    1.46,
+    4.95
+   ],
+   "wr2": [
+    0.05,
+    1.37,
+    5.14
+   ],
+   "wr3": [
+    0.05,
+    1.48,
+    4.78
+   ]
+  },
+  "codes": {
+   "0": 925,
+   "12": 355
+  },
+  "other": [],
+  "tasks": 160,
+  "domains": 16,
+  "wr0": {
+   "solved": 105,
+   "score": 10.5,
+   "lost": 31,
+   "gained": 0,
+   "n": 105,
+   "med": 2.02,
+   "p90": 108.8,
+   "p95": 602.47,
+   "over2": 0.505,
+   "over4": 0.41,
+   "max": 9293.2,
+   "time_med": 1.47
+  },
+  "wr1": {
+   "solved": 122,
+   "score": 12.2,
+   "lost": 14,
+   "gained": 0,
+   "n": 122,
+   "med": 1.0,
+   "p90": 3.64,
+   "p95": 34.17,
+   "over2": 0.213,
+   "over4": 0.082,
+   "max": 21094.9,
+   "time_med": 1.0
+  },
+  "wr2": {
+   "solved": 103,
+   "score": 10.3,
+   "lost": 33,
+   "gained": 0,
+   "n": 103,
+   "med": 1.45,
+   "p90": 100.93,
+   "p95": 432.58,
+   "over2": 0.456,
+   "over4": 0.34,
+   "max": 3050.6,
+   "time_med": 1.0
+  },
+  "wr3": {
+   "solved": 82,
+   "score": 8.2,
+   "lost": 54,
+   "gained": 0,
+   "n": 82,
+   "med": 1.01,
+   "p90": 17.09,
+   "p95": 911.41,
+   "over2": 0.268,
+   "over4": 0.159,
+   "max": 9680.4,
+   "time_med": 1.06
+  },
+  "alt": {
+   "solved": 128,
+   "score": 12.8,
+   "lost": 10,
+   "gained": 2,
+   "n": 126,
+   "med": 1.31,
+   "p90": 2.98,
+   "p95": 3.27,
+   "over2": 0.198,
+   "over4": 0.024,
+   "max": 1181.6,
+   "time_med": 4.44
+  },
+  "slices": {
+   "solved": 127,
+   "score": 12.7,
+   "lost": 9,
+   "gained": 0
+  },
+  "ind_t": {
+   "solved": 127,
+   "score": 12.7,
+   "lost": 9,
+   "gained": 0,
+   "n": 127,
+   "med": 3.5,
+   "p90": 11.24,
+   "p95": 49.63,
+   "over2": 0.882,
+   "over4": 0.283,
+   "max": 771.1,
+   "time_med": 4.14,
+   "bound": {
+    "n": 28,
+    "p95": 1.2,
+    "max": 1.21,
+    "promised_unsolved": 0,
+    "promised": 127
+   }
+  },
+  "ins_t0.5": {
+   "solved": 129,
+   "score": 12.9,
+   "lost": 9,
+   "gained": 2,
+   "n": 127,
+   "med": 3.61,
+   "p90": 11.84,
+   "p95": 47.14,
+   "over2": 0.764,
+   "over4": 0.433,
+   "max": 751.3,
+   "time_med": 6.64,
+   "bound": {
+    "n": 35,
+    "p95": 1.21,
+    "max": 1.29,
+    "promised_unsolved": 0,
+    "promised": 128
+   }
+  },
+  "ins_t0.75": {
+   "solved": 129,
+   "score": 12.9,
+   "lost": 9,
+   "gained": 2,
+   "n": 127,
+   "med": 3.53,
+   "p90": 11.11,
+   "p95": 51.93,
+   "over2": 0.866,
+   "over4": 0.331,
+   "max": 768.6,
+   "time_med": 5.22,
+   "bound": {
+    "n": 37,
+    "p95": 1.18,
+    "max": 1.3,
+    "promised_unsolved": 0,
+    "promised": 129
+   }
+  },
+  "oracle": {
+   "solved": 136,
+   "score": 13.6,
+   "lost": 0,
+   "gained": 0
+  },
+  "pairs": {
+   "ins_t0.5|alt": [
+    2,
+    1,
+    1.0
+   ],
+   "ins_t0.75|alt": [
+    2,
+    1,
+    1.0
+   ],
+   "ind_t|alt": [
+    2,
+    3,
+    1.0
+   ],
+   "ins_t0.5|slices": [
+    3,
+    1,
+    0.62
+   ],
+   "ins_t0.75|slices": [
+    2,
+    0,
+    0.5
+   ],
+   "ind_t|slices": [
+    0,
+    0,
+    1.0
+   ],
+   "alt|slices": [
+    3,
+    2,
+    1.0
+   ],
+   "ins_t0.5|ind_t": [
+    3,
+    1,
+    0.62
+   ],
+   "alt|wr1": [
+    10,
+    4,
+    0.18
+   ],
+   "slices|wr1": [
+    9,
+    4,
+    0.27
+   ],
+   "ind_t|wr1": [
+    9,
+    4,
+    0.27
+   ],
+   "ins_t0.5|wr1": [
+    12,
+    5,
+    0.14
+   ],
+   "ins_t0.75|wr1": [
+    11,
+    4,
+    0.12
+   ]
+  },
+  "worst_domains_alt": {
+   "transport-sat08-strips": [
+    2.2,
+    10
+   ],
+   "transport-sat11-strips": [
+    2.04,
+    8
+   ],
+   "driverlog": [
+    1.72,
+    10
+   ],
+   "miconic": [
+    1.61,
+    10
+   ],
+   "childsnack-sat14-strips": [
+    1.6,
+    10
+   ],
+   "sokoban-sat08-strips": [
+    1.49,
+    7
+   ],
+   "blocks": [
+    1.42,
+    10
+   ],
+   "gripper": [
+    1.31,
+    10
+   ]
+  },
+  "portfolio_0.5": {
+   "insured": 129,
+   "portfolio": 128,
+   "only": [
+    1,
+    0
+   ]
+  },
+  "missed_0.5": {
+   "n": 1,
+   "inside_guarantee": 0
+  },
+  "portfolio_0.75": {
+   "insured": 129,
+   "portfolio": 129,
+   "only": [
+    0,
+    0
+   ]
+  },
+  "missed_0.75": {
+   "n": 1,
+   "inside_guarantee": 0
+  },
+  "parts": {
+   "projections": {
+    "tasks": 160,
+    "alt": 128,
+    "any_single": 136,
+    "slices": 127,
+    "gained": 2,
+    "lost": 10,
+    "slices_lost": 9,
+    "n": 38,
+    "time": 4.44,
+    "exp": 1.34,
+    "time_per_exp": 4.14
+   },
+   "table1": {
+    "tasks": 827,
+    "alt": 394,
+    "any_single": 473,
+    "slices": 418,
+    "gained": 8,
+    "lost": 87,
+    "slices_lost": 55,
+    "n": 126,
+    "time": 6.66,
+    "exp": 1.02,
+    "time_per_exp": 7.11
+   },
+   "table1_same_tasks": {
+    "tasks": 160,
+    "alt": 92,
+    "any_single": 108,
+    "slices": 95,
+    "gained": 1,
+    "lost": 17,
+    "slices_lost": 13,
+    "n": 23,
+    "time": 8.47,
+    "exp": 1.0,
+    "time_per_exp": 10.14
+   }
+  }
+ },
+ "both": {
+  "tasks": 238,
+  "domains": 16,
+  "wr0": {
+   "solved": 158,
+   "score": 10.6,
+   "lost": 48,
+   "gained": 0,
+   "n": 158,
+   "med": 1.77,
+   "p90": 96.2,
+   "p95": 547.93,
+   "over2": 0.487,
+   "over4": 0.367,
+   "max": 9293.2,
+   "time_med": 1.44
+  },
+  "wr1": {
+   "solved": 181,
+   "score": 12.2,
+   "lost": 25,
+   "gained": 0,
+   "n": 181,
+   "med": 1.0,
+   "p90": 3.53,
+   "p95": 13.14,
+   "over2": 0.21,
+   "over4": 0.083,
+   "max": 21094.9,
+   "time_med": 1.0
+  },
+  "wr2": {
+   "solved": 155,
+   "score": 10.4,
+   "lost": 51,
+   "gained": 0,
+   "n": 155,
+   "med": 1.25,
+   "p90": 100.61,
+   "p95": 351.4,
+   "over2": 0.413,
+   "over4": 0.303,
+   "max": 3050.6,
+   "time_med": 1.0
+  },
+  "wr3": {
+   "solved": 125,
+   "score": 8.4,
+   "lost": 81,
+   "gained": 0,
+   "n": 125,
+   "med": 1.0,
+   "p90": 18.84,
+   "p95": 808.85,
+   "over2": 0.264,
+   "over4": 0.16,
+   "max": 9680.4,
+   "time_med": 1.07
+  },
+  "alt": {
+   "solved": 189,
+   "score": 12.7,
+   "lost": 19,
+   "gained": 2,
+   "n": 187,
+   "med": 1.31,
+   "p90": 2.65,
+   "p95": 3.25,
+   "over2": 0.182,
+   "over4": 0.027,
+   "max": 2483.8,
+   "time_med": 4.34
+  },
+  "slices": {
+   "solved": 191,
+   "score": 12.8,
+   "lost": 15,
+   "gained": 0
+  },
+  "ind_t": {
+   "solved": 192,
+   "score": 12.9,
+   "lost": 14,
+   "gained": 0,
+   "n": 192,
+   "med": 3.46,
+   "p90": 11.28,
+   "p95": 56.5,
+   "over2": 0.88,
+   "over4": 0.302,
+   "max": 775.5,
+   "time_med": 4.16,
+   "bound": {
+    "n": 41,
+    "p95": 1.2,
+    "max": 1.29,
+    "promised_unsolved": 0,
+    "promised": 191
+   }
+  },
+  "ins_t0.5": {
+   "solved": 194,
+   "score": 13.0,
+   "lost": 14,
+   "gained": 2,
+   "n": 192,
+   "med": 3.59,
+   "p90": 11.95,
+   "p95": 48.93,
+   "over2": 0.781,
+   "over4": 0.432,
+   "max": 798.6,
+   "time_med": 6.42,
+   "bound": {
+    "n": 51,
+    "p95": 1.18,
+    "max": 1.29,
+    "promised_unsolved": 0,
+    "promised": 192
+   }
+  },
+  "ins_t0.75": {
+   "solved": 193,
+   "score": 13.0,
+   "lost": 15,
+   "gained": 2,
+   "n": 191,
+   "med": 3.51,
+   "p90": 11.4,
+   "p95": 55.2,
+   "over2": 0.864,
+   "over4": 0.346,
+   "max": 832.5,
+   "time_med": 5.14,
+   "bound": {
+    "n": 50,
+    "p95": 1.16,
+    "max": 1.3,
+    "promised_unsolved": 0,
+    "promised": 193
+   }
+  },
+  "oracle": {
+   "solved": 206,
+   "score": 13.9,
+   "lost": 0,
+   "gained": 0
+  },
+  "pairs": {
+   "ins_t0.5|alt": [
+    6,
+    1,
+    0.12
+   ],
+   "ins_t0.75|alt": [
+    6,
+    2,
+    0.29
+   ],
+   "ind_t|alt": [
+    7,
+    4,
+    0.55
+   ],
+   "ins_t0.5|slices": [
+    4,
+    1,
+    0.38
+   ],
+   "ins_t0.75|slices": [
+    2,
+    0,
+    0.5
+   ],
+   "ind_t|slices": [
+    1,
+    0,
+    1.0
+   ],
+   "alt|slices": [
+    4,
+    6,
+    0.75
+   ],
+   "ins_t0.5|ind_t": [
+    4,
+    2,
+    0.69
+   ],
+   "alt|wr1": [
+    15,
+    7,
+    0.13
+   ],
+   "slices|wr1": [
+    17,
+    7,
+    0.064
+   ],
+   "ind_t|wr1": [
+    17,
+    6,
+    0.035
+   ],
+   "ins_t0.5|wr1": [
+    21,
+    8,
+    0.024
+   ],
+   "ins_t0.75|wr1": [
+    19,
+    7,
+    0.029
+   ]
+  },
+  "worst_domains_alt": {
+   "floortile-sat11-strips": [
+    1181.6,
+    3
+   ],
+   "transport-sat11-strips": [
+    2.04,
+    12
+   ],
+   "transport-sat08-strips": [
+    1.72,
+    15
+   ],
+   "miconic": [
+    1.61,
+    15
+   ],
+   "childsnack-sat14-strips": [
+    1.61,
+    15
+   ],
+   "driverlog": [
+    1.53,
+    13
+   ],
+   "blocks": [
+    1.4,
+    15
+   ],
+   "sokoban-sat11-strips": [
+    1.37,
+    9
+   ]
+  },
+  "portfolio_0.5": {
+   "insured": 194,
+   "portfolio": 192,
+   "only": [
+    2,
+    0
+   ]
+  },
+  "missed_0.5": {
+   "n": 1,
+   "inside_guarantee": 0
+  },
+  "portfolio_0.75": {
+   "insured": 193,
+   "portfolio": 193,
+   "only": [
+    0,
+    0
+   ]
+  },
+  "missed_0.75": {
+   "n": 2,
+   "inside_guarantee": 0
+  }
+ }
+}

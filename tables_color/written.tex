@@ -1,0 +1,16 @@
+{\tabstyle
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+\rowcolor{tabhead}& \multicolumn{5}{c}{first sample} & \multicolumn{5}{c}{fresh tasks}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+\rowcolor{tabhead}search & solved & lost & gained & median & 95\% & solved & lost & gained & median & 95\%\\
+\midrule
+best single search & 59 & 11 & 0 & 1.01 & 9.08 & 122 & 14 & 0 & 1.00 & 34.17\\
+\rowcolor{tabzebra}alternation & 61 & 9 & 0 & 1.31 & 2.90 & 128 & 10 & \best{2} & 1.31 & 3.27\\
+equal time slices & 64 & 6 & 0 & -- & -- & 127 & \best{9} & 0 & -- & --\\
+\rowcolor{tabzebra}separate lanes, shared states & \best{65} & \best{5} & 0 & 3.34 & 56.86 & 127 & \best{9} & 0 & 3.50 & 49.63\\
+\rowcolor{tabours}insured, $\lambda=.5$ & \best{65} & \best{5} & 0 & 3.43 & 47.95 & \best{129} & \best{9} & \best{2} & 3.61 & 47.14\\
+\rowcolor{tabours}insured, $\lambda=.75$ & 64 & 6 & 0 & 3.36 & 68.09 & \best{129} & \best{9} & \best{2} & 3.53 & 51.93\\
+best of the four, chosen afterwards & 70 & 0 & 0 & -- & -- & 136 & 0 & 0 & -- & --\\
+\bottomrule
+\end{tabular}}%

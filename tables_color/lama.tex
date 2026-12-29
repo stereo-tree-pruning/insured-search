@@ -1,0 +1,19 @@
+{\tabstyle
+\begin{tabular}{lrrrrr}
+\toprule
+\rowcolor{tabhead}& & domain & \multicolumn{2}{c}{against the four} & only one\\
+\cmidrule(lr){4-5}
+\rowcolor{tabhead}search & solved & score & lost & gained & (against LAMA)\\
+\midrule
+$h^{\mathrm{FF}}$, best single search & 399 & 41.2 & 74 & 0 & 14:209\\
+\rowcolor{tabours}insured, $\lambda=.5$, alternation as guest & 403 & 41.4 & 72 & 2 & 19:210\\
+LAMA & 594 & 61.3 & 39 & \best{160} & --\\
+\midrule
+\rowcolor{tabours}LAMA as guest, $\lambda=.1$ & \best{602} & \best{62.1} & 31 & \best{160} & 9:1\\
+\rowcolor{tabours}LAMA as guest, $\lambda=.25$ & 593 & 60.9 & 31 & 151 & 11:12\\
+\rowcolor{tabours}LAMA as guest, $\lambda=.5$ & 579 & 59.5 & \best{27} & 133 & 16:31\\
+\rowcolor{tabours}LAMA as guest, $\lambda=.75$ & 563 & 57.8 & 33 & 123 & 20:51\\
+\midrule
+\rowcolor{tabzebra}best of LAMA and the four, chosen afterwards & 633 & 65.7 & 0 & 160 & --\\
+\bottomrule
+\end{tabular}}%

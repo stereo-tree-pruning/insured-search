@@ -1,0 +1,16 @@
+{\tabstyle
+\begin{tabular}{lrrrrrr}
+\toprule
+\rowcolor{tabhead}& \multicolumn{3}{c}{fresh tasks} & \multicolumn{3}{c}{first sample}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\rowcolor{tabhead}pool of heuristics & alternation & time slices & insured & alternation & time slices & insured\\
+\midrule
+hand-made, four & 394 ($-$24) & \best{418} & 403 ($-$15) & 208 ($-$13) & \best{221} & 220 ($-$1)\\
+\rowcolor{tabzebra}hand-made, seven & 409 ($-$73) & \best{482} & 469 ($-$13) & 208 ($-$34) & \best{242} & 238 ($-$4)\\
+hand-made, four, preferred operators & 370 ($-$73) & \best{443} & 437 ($-$6) & 199 & -- & \best{226}\\
+\rowcolor{tabzebra}random projections, four & \best{181} & 158 ($-$23) & 174 ($-$7) & \best{98} & 90 ($-$8) & 96 ($-$2)\\
+written by a language model, four & 128 & 127 ($-$1) & \best{129} & 61 ($-$3) & 64 & \best{65}\\
+\midrule
+\rowcolor{tabzebra}largest shortfall & 73 (16\%) & 23 (13\%) & \best{15} (4\%) & 34 (14\%) & 8 (8\%) & \best{4} (2\%)\\
+\bottomrule
+\end{tabular}}%

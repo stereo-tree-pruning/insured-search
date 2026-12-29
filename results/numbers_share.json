@@ -1,0 +1,636 @@
+{
+ "30 s, 827 tasks": {
+  "lama": 594,
+  "single": 473,
+  "either": 633,
+  "lost_by_lama": 39,
+  "share": {
+   "0": {
+    "solved": 594,
+    "won": 0,
+    "given_up": 0,
+    "p": 1.0,
+    "lost": 39,
+    "promised": 0
+   },
+   "0.05": {
+    "solved": 600,
+    "won": 7,
+    "given_up": 1,
+    "p": 0.0703125,
+    "lost": 33,
+    "promised": 326
+   },
+   "0.1": {
+    "solved": 602,
+    "won": 9,
+    "given_up": 1,
+    "p": 0.021484375,
+    "lost": 31,
+    "promised": 350
+   },
+   "0.2": {
+    "solved": 597,
+    "won": 10,
+    "given_up": 7,
+    "p": 0.629058837890625,
+    "lost": 31,
+    "promised": 374
+   },
+   "0.3": {
+    "solved": 591,
+    "won": 12,
+    "given_up": 15,
+    "p": 0.7011080384254456,
+    "lost": 30,
+    "promised": 383
+   },
+   "0.4": {
+    "solved": 584,
+    "won": 13,
+    "given_up": 23,
+    "p": 0.13249816396273675,
+    "lost": 31,
+    "promised": 388
+   },
+   "0.5": {
+    "solved": 579,
+    "won": 16,
+    "given_up": 31,
+    "p": 0.03998605682605215,
+    "lost": 27,
+    "promised": 395
+   },
+   "0.6": {
+    "solved": 573,
+    "won": 19,
+    "given_up": 40,
+    "p": 0.008641499683281734,
+    "lost": 28,
+    "promised": 405
+   },
+   "0.7": {
+    "solved": 568,
+    "won": 20,
+    "given_up": 46,
+    "p": 0.0018582303075658085,
+    "lost": 31,
+    "promised": 407
+   },
+   "0.8": {
+    "solved": 552,
+    "won": 20,
+    "given_up": 62,
+    "p": 3.714641593828418e-06,
+    "lost": 36,
+    "promised": 410
+   },
+   "0.9": {
+    "solved": 537,
+    "won": 21,
+    "given_up": 78,
+    "p": 6.88231823830183e-09,
+    "lost": 38,
+    "promised": 417
+   },
+   "1": {
+    "solved": 418,
+    "won": 21,
+    "given_up": 197,
+    "p": 4.920234114985667e-37,
+    "lost": 55,
+    "promised": 418
+   }
+  }
+ },
+ "10 s, 414 tasks": {
+  "lama": 268,
+  "single": 206,
+  "either": 286,
+  "lost_by_lama": 18,
+  "share": {
+   "0": {
+    "solved": 268,
+    "won": 0,
+    "given_up": 0,
+    "p": 1.0,
+    "lost": 18,
+    "promised": 0
+   },
+   "0.05": {
+    "solved": 267,
+    "won": 2,
+    "given_up": 3,
+    "p": 1.0,
+    "lost": 19,
+    "promised": 124
+   },
+   "0.1": {
+    "solved": 266,
+    "won": 3,
+    "given_up": 5,
+    "p": 0.7265625,
+    "lost": 19,
+    "promised": 142
+   },
+   "0.2": {
+    "solved": 265,
+    "won": 4,
+    "given_up": 7,
+    "p": 0.548828125,
+    "lost": 18,
+    "promised": 161
+   },
+   "0.3": {
+    "solved": 264,
+    "won": 5,
+    "given_up": 9,
+    "p": 0.4239501953125,
+    "lost": 17,
+    "promised": 167
+   },
+   "0.4": {
+    "solved": 260,
+    "won": 5,
+    "given_up": 13,
+    "p": 0.09625244140625,
+    "lost": 19,
+    "promised": 169
+   },
+   "0.5": {
+    "solved": 256,
+    "won": 6,
+    "given_up": 18,
+    "p": 0.022655844688415527,
+    "lost": 19,
+    "promised": 173
+   },
+   "0.6": {
+    "solved": 252,
+    "won": 7,
+    "given_up": 23,
+    "p": 0.005222879350185395,
+    "lost": 19,
+    "promised": 175
+   },
+   "0.7": {
+    "solved": 245,
+    "won": 7,
+    "given_up": 30,
+    "p": 0.00019107642583549023,
+    "lost": 20,
+    "promised": 175
+   },
+   "0.8": {
+    "solved": 233,
+    "won": 8,
+    "given_up": 43,
+    "p": 6.867117736675254e-07,
+    "lost": 22,
+    "promised": 176
+   },
+   "0.9": {
+    "solved": 223,
+    "won": 8,
+    "given_up": 53,
+    "p": 2.98644165040024e-09,
+    "lost": 26,
+    "promised": 178
+   },
+   "1": {
+    "solved": 183,
+    "won": 10,
+    "given_up": 95,
+    "p": 1.5854524913510498e-18,
+    "lost": 23,
+    "promised": 183
+   }
+  },
+  "ins5": 176,
+  "alt": 167
+ },
+ "30 s, 414 tasks": {
+  "lama": 292,
+  "single": 227,
+  "either": 315,
+  "lost_by_lama": 23,
+  "share": {
+   "0": {
+    "solved": 292,
+    "won": 0,
+    "given_up": 0,
+    "p": 1.0,
+    "lost": 23,
+    "promised": 0
+   },
+   "0.05": {
+    "solved": 293,
+    "won": 2,
+    "given_up": 1,
+    "p": 1.0,
+    "lost": 21,
+    "promised": 157
+   },
+   "0.1": {
+    "solved": 294,
+    "won": 3,
+    "given_up": 1,
+    "p": 0.625,
+    "lost": 20,
+    "promised": 167
+   },
+   "0.2": {
+    "solved": 294,
+    "won": 5,
+    "given_up": 3,
+    "p": 0.7265625,
+    "lost": 18,
+    "promised": 175
+   },
+   "0.3": {
+    "solved": 292,
+    "won": 6,
+    "given_up": 6,
+    "p": 1.0,
+    "lost": 18,
+    "promised": 178
+   },
+   "0.4": {
+    "solved": 291,
+    "won": 8,
+    "given_up": 9,
+    "p": 1.0,
+    "lost": 17,
+    "promised": 185
+   },
+   "0.5": {
+    "solved": 290,
+    "won": 9,
+    "given_up": 11,
+    "p": 0.8238029479980469,
+    "lost": 15,
+    "promised": 189
+   },
+   "0.6": {
+    "solved": 288,
+    "won": 11,
+    "given_up": 15,
+    "p": 0.557197093963623,
+    "lost": 14,
+    "promised": 193
+   },
+   "0.7": {
+    "solved": 279,
+    "won": 11,
+    "given_up": 24,
+    "p": 0.040959591511636986,
+    "lost": 18,
+    "promised": 194
+   },
+   "0.8": {
+    "solved": 274,
+    "won": 11,
+    "given_up": 29,
+    "p": 0.006426576095691416,
+    "lost": 18,
+    "promised": 195
+   },
+   "0.9": {
+    "solved": 260,
+    "won": 11,
+    "given_up": 43,
+    "p": 1.401305745618586e-05,
+    "lost": 21,
+    "promised": 196
+   },
+   "1": {
+    "solved": 198,
+    "won": 11,
+    "given_up": 105,
+    "p": 2.1087572875819484e-20,
+    "lost": 29,
+    "promised": 198
+   }
+  },
+  "ins5": 193,
+  "alt": 187
+ },
+ "60 s, 414 tasks": {
+  "lama": 305,
+  "single": 236,
+  "either": 330,
+  "lost_by_lama": 25,
+  "share": {
+   "0": {
+    "solved": 305,
+    "won": 0,
+    "given_up": 0,
+    "p": 1.0,
+    "lost": 25,
+    "promised": 0
+   },
+   "0.05": {
+    "solved": 307,
+    "won": 3,
+    "given_up": 1,
+    "p": 0.625,
+    "lost": 23,
+    "promised": 167
+   },
+   "0.1": {
+    "solved": 308,
+    "won": 5,
+    "given_up": 2,
+    "p": 0.453125,
+    "lost": 22,
+    "promised": 175
+   },
+   "0.2": {
+    "solved": 309,
+    "won": 7,
+    "given_up": 3,
+    "p": 0.34375,
+    "lost": 19,
+    "promised": 185
+   },
+   "0.3": {
+    "solved": 311,
+    "won": 9,
+    "given_up": 3,
+    "p": 0.14599609375,
+    "lost": 16,
+    "promised": 193
+   },
+   "0.4": {
+    "solved": 307,
+    "won": 9,
+    "given_up": 7,
+    "p": 0.803619384765625,
+    "lost": 17,
+    "promised": 195
+   },
+   "0.5": {
+    "solved": 303,
+    "won": 9,
+    "given_up": 11,
+    "p": 0.8238029479980469,
+    "lost": 17,
+    "promised": 198
+   },
+   "0.6": {
+    "solved": 301,
+    "won": 10,
+    "given_up": 14,
+    "p": 0.5412561893463135,
+    "lost": 16,
+    "promised": 204
+   },
+   "0.7": {
+    "solved": 298,
+    "won": 11,
+    "given_up": 18,
+    "p": 0.26493089646101,
+    "lost": 15,
+    "promised": 206
+   },
+   "0.8": {
+    "solved": 292,
+    "won": 12,
+    "given_up": 25,
+    "p": 0.04703102743951604,
+    "lost": 15,
+    "promised": 209
+   },
+   "0.9": {
+    "solved": 280,
+    "won": 12,
+    "given_up": 37,
+    "p": 0.0004697573180081349,
+    "lost": 19,
+    "promised": 211
+   },
+   "1": {
+    "solved": 213,
+    "won": 13,
+    "given_up": 105,
+    "p": 4.764406071312223e-19,
+    "lost": 23,
+    "promised": 213
+   }
+  },
+  "ins5": 204,
+  "alt": 193
+ },
+ "120 s, 414 tasks": {
+  "lama": 316,
+  "single": 246,
+  "either": 340,
+  "lost_by_lama": 24,
+  "share": {
+   "0": {
+    "solved": 316,
+    "won": 0,
+    "given_up": 0,
+    "p": 1.0,
+    "lost": 24,
+    "promised": 0
+   },
+   "0.05": {
+    "solved": 320,
+    "won": 5,
+    "given_up": 1,
+    "p": 0.21875,
+    "lost": 19,
+    "promised": 175
+   },
+   "0.1": {
+    "solved": 320,
+    "won": 5,
+    "given_up": 1,
+    "p": 0.21875,
+    "lost": 19,
+    "promised": 185
+   },
+   "0.2": {
+    "solved": 320,
+    "won": 7,
+    "given_up": 3,
+    "p": 0.34375,
+    "lost": 19,
+    "promised": 195
+   },
+   "0.3": {
+    "solved": 320,
+    "won": 8,
+    "given_up": 4,
+    "p": 0.3876953125,
+    "lost": 19,
+    "promised": 204
+   },
+   "0.4": {
+    "solved": 321,
+    "won": 10,
+    "given_up": 5,
+    "p": 0.30175781249999994,
+    "lost": 17,
+    "promised": 209
+   },
+   "0.5": {
+    "solved": 318,
+    "won": 11,
+    "given_up": 9,
+    "p": 0.8238029479980469,
+    "lost": 19,
+    "promised": 213
+   },
+   "0.6": {
+    "solved": 318,
+    "won": 13,
+    "given_up": 11,
+    "p": 0.8388197422027588,
+    "lost": 17,
+    "promised": 216
+   },
+   "0.7": {
+    "solved": 316,
+    "won": 14,
+    "given_up": 14,
+    "p": 1.0,
+    "lost": 15,
+    "promised": 220
+   },
+   "0.8": {
+    "solved": 309,
+    "won": 14,
+    "given_up": 21,
+    "p": 0.31050465907901537,
+    "lost": 15,
+    "promised": 221
+   },
+   "0.9": {
+    "solved": 301,
+    "won": 15,
+    "given_up": 30,
+    "p": 0.035697803555194696,
+    "lost": 13,
+    "promised": 225
+   },
+   "1": {
+    "solved": 227,
+    "won": 15,
+    "given_up": 104,
+    "p": 1.450249679735154e-17,
+    "lost": 19,
+    "promised": 227
+   }
+  },
+  "ins5": 217,
+  "alt": 204
+ },
+ "300 s, 414 tasks": {
+  "lama": 331,
+  "single": 256,
+  "either": 347,
+  "lost_by_lama": 16,
+  "share": {
+   "0": {
+    "solved": 331,
+    "won": 0,
+    "given_up": 0,
+    "p": 1.0,
+    "lost": 16,
+    "promised": 0
+   },
+   "0.05": {
+    "solved": 333,
+    "won": 4,
+    "given_up": 2,
+    "p": 0.6875,
+    "lost": 13,
+    "promised": 189
+   },
+   "0.1": {
+    "solved": 334,
+    "won": 6,
+    "given_up": 3,
+    "p": 0.5078125,
+    "lost": 12,
+    "promised": 198
+   },
+   "0.2": {
+    "solved": 336,
+    "won": 8,
+    "given_up": 3,
+    "p": 0.2265625,
+    "lost": 10,
+    "promised": 213
+   },
+   "0.3": {
+    "solved": 336,
+    "won": 10,
+    "given_up": 5,
+    "p": 0.30175781249999994,
+    "lost": 9,
+    "promised": 220
+   },
+   "0.4": {
+    "solved": 337,
+    "won": 10,
+    "given_up": 4,
+    "p": 0.1795654296875,
+    "lost": 8,
+    "promised": 227
+   },
+   "0.5": {
+    "solved": 335,
+    "won": 11,
+    "given_up": 7,
+    "p": 0.480682373046875,
+    "lost": 8,
+    "promised": 230
+   },
+   "0.6": {
+    "solved": 335,
+    "won": 11,
+    "given_up": 7,
+    "p": 0.480682373046875,
+    "lost": 7,
+    "promised": 232
+   },
+   "0.7": {
+    "solved": 334,
+    "won": 12,
+    "given_up": 9,
+    "p": 0.6636238098144531,
+    "lost": 7,
+    "promised": 235
+   },
+   "0.8": {
+    "solved": 330,
+    "won": 12,
+    "given_up": 13,
+    "p": 1.0,
+    "lost": 9,
+    "promised": 236
+   },
+   "0.9": {
+    "solved": 320,
+    "won": 12,
+    "given_up": 23,
+    "p": 0.08953107893466952,
+    "lost": 9,
+    "promised": 237
+   },
+   "1": {
+    "solved": 238,
+    "won": 12,
+    "given_up": 105,
+    "p": 1.0387903364952914e-19,
+    "lost": 18,
+    "promised": 238
+   }
+  },
+  "ins5": 237,
+  "alt": 221
+ }
+}

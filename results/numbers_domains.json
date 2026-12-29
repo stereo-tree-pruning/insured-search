@@ -1,0 +1,387 @@
+{
+ "first": {
+  "ins_t0.5|alt": {
+   "won": 18,
+   "lost": 6,
+   "domains": [
+    16,
+    4
+   ],
+   "p_tasks": 0.0227,
+   "p_domains": 0.0565
+  },
+  "ins_t0.75|alt": {
+   "won": 19,
+   "lost": 6,
+   "domains": [
+    16,
+    4
+   ],
+   "p_tasks": 0.0146,
+   "p_domains": 0.045
+  },
+  "ind_t|alt": {
+   "won": 24,
+   "lost": 13,
+   "domains": [
+    18,
+    7
+   ],
+   "p_tasks": 0.0989,
+   "p_domains": 0.161
+  },
+  "ins_t0.5|slices": {
+   "won": 8,
+   "lost": 9,
+   "domains": [
+    6,
+    6
+   ],
+   "p_tasks": 1.0,
+   "p_domains": 1.0
+  },
+  "ins_t0.75|slices": {
+   "won": 7,
+   "lost": 7,
+   "domains": [
+    5,
+    5
+   ],
+   "p_tasks": 1.0,
+   "p_domains": 1.0
+  },
+  "ind_t|slices": {
+   "won": 1,
+   "lost": 3,
+   "domains": [
+    1,
+    3
+   ],
+   "p_tasks": 0.625,
+   "p_domains": 0.623
+  },
+  "alt|slices": {
+   "won": 12,
+   "lost": 25,
+   "domains": [
+    7,
+    20
+   ],
+   "p_tasks": 0.047,
+   "p_domains": 0.0786
+  },
+  "ins_t0.5|portfolio0.5": {
+   "won": 5,
+   "lost": 2,
+   "domains": [
+    5,
+    2
+   ],
+   "p_tasks": 0.453,
+   "p_domains": 0.452
+  },
+  "ins_t0.75|portfolio0.75": {
+   "won": 0,
+   "lost": 2,
+   "domains": [
+    0,
+    2
+   ],
+   "p_tasks": 0.5,
+   "p_domains": 0.497
+  },
+  "solved": {
+   "add": 210,
+   "alt": 208,
+   "cea": 204,
+   "cg": 205,
+   "ff": 195,
+   "ind_t": 219,
+   "ins_t0.5": 220,
+   "ins_t0.75": 221,
+   "slices": 221,
+   "portfolio0.5": 217,
+   "portfolio0.75": 223
+  }
+ },
+ "fresh": {
+  "ins_t0.5|alt": {
+   "won": 22,
+   "lost": 13,
+   "domains": [
+    17,
+    11
+   ],
+   "p_tasks": 0.175,
+   "p_domains": 0.19
+  },
+  "ins_t0.75|alt": {
+   "won": 27,
+   "lost": 12,
+   "domains": [
+    19,
+    9
+   ],
+   "p_tasks": 0.0237,
+   "p_domains": 0.0479
+  },
+  "ind_t|alt": {
+   "won": 34,
+   "lost": 14,
+   "domains": [
+    21,
+    9
+   ],
+   "p_tasks": 0.00552,
+   "p_domains": 0.0136
+  },
+  "ins_t0.5|slices": {
+   "won": 3,
+   "lost": 18,
+   "domains": [
+    3,
+    16
+   ],
+   "p_tasks": 0.00149,
+   "p_domains": 0.00328
+  },
+  "ins_t0.75|slices": {
+   "won": 3,
+   "lost": 12,
+   "domains": [
+    3,
+    11
+   ],
+   "p_tasks": 0.0352,
+   "p_domains": 0.047
+  },
+  "ind_t|slices": {
+   "won": 1,
+   "lost": 5,
+   "domains": [
+    1,
+    5
+   ],
+   "p_tasks": 0.219,
+   "p_domains": 0.218
+  },
+  "alt|slices": {
+   "won": 13,
+   "lost": 37,
+   "domains": [
+    8,
+    22
+   ],
+   "p_tasks": 0.000936,
+   "p_domains": 0.00399
+  },
+  "ins_t0.5|portfolio0.5": {
+   "won": 1,
+   "lost": 1,
+   "domains": [
+    1,
+    1
+   ],
+   "p_tasks": 1.0,
+   "p_domains": 1.0
+  },
+  "ins_t0.75|portfolio0.75": {
+   "won": 1,
+   "lost": 6,
+   "domains": [
+    1,
+    6
+   ],
+   "p_tasks": 0.125,
+   "p_domains": 0.126
+  },
+  "solved": {
+   "add": 395,
+   "alt": 394,
+   "cea": 373,
+   "cg": 389,
+   "ff": 399,
+   "ind_t": 414,
+   "ins_t0.5": 403,
+   "ins_t0.75": 409,
+   "slices": 418,
+   "portfolio0.5": 403,
+   "portfolio0.75": 414
+  }
+ },
+ "projections": {
+  "ins_t0.5|alt": {
+   "won": 1,
+   "lost": 8,
+   "domains": [
+    0,
+    6
+   ],
+   "p_tasks": 0.0391,
+   "p_domains": 0.0305
+  },
+  "ins_t0.75|alt": {
+   "won": 1,
+   "lost": 11,
+   "domains": [
+    0,
+    8
+   ],
+   "p_tasks": 0.00635,
+   "p_domains": 0.00792
+  },
+  "ind_t|alt": {
+   "won": 2,
+   "lost": 25,
+   "domains": [
+    1,
+    18
+   ],
+   "p_tasks": 5.65e-06,
+   "p_domains": 6e-05
+  },
+  "ins_t0.5|slices": {
+   "won": 20,
+   "lost": 4,
+   "domains": [
+    14,
+    3
+   ],
+   "p_tasks": 0.00154,
+   "p_domains": 0.0065
+  },
+  "ins_t0.75|slices": {
+   "won": 16,
+   "lost": 3,
+   "domains": [
+    14,
+    3
+   ],
+   "p_tasks": 0.00443,
+   "p_domains": 0.00925
+  },
+  "ind_t|slices": {
+   "won": 0,
+   "lost": 0,
+   "domains": [
+    0,
+    0
+   ],
+   "p_tasks": 1.0,
+   "p_domains": 1.0
+  },
+  "alt|slices": {
+   "won": 25,
+   "lost": 2,
+   "domains": [
+    18,
+    1
+   ],
+   "p_tasks": 5.65e-06,
+   "p_domains": 6e-05
+  },
+  "ins_t0.5|portfolio0.5": {
+   "won": 2,
+   "lost": 0,
+   "domains": [
+    2,
+    0
+   ],
+   "p_tasks": 0.5,
+   "p_domains": 0.497
+  },
+  "ins_t0.75|portfolio0.75": {
+   "won": 0,
+   "lost": 0,
+   "domains": [
+    0,
+    0
+   ],
+   "p_tasks": 1.0,
+   "p_domains": 1.0
+  },
+  "solved": {
+   "alt": 181,
+   "ind_t": 158,
+   "ins_t0.5": 174,
+   "ins_t0.75": 171,
+   "pdb1": 153,
+   "pdb2": 156,
+   "pdb3": 155,
+   "pdb4": 157,
+   "slices": 158,
+   "portfolio0.5": 172,
+   "portfolio0.75": 171
+  }
+ },
+ "shares": {
+  "components": [
+   "alt",
+   "ff",
+   "add",
+   "cg",
+   "cea"
+  ],
+  "chosen": [
+   0.2,
+   0.2,
+   0.3,
+   0.3,
+   0.0
+  ],
+  "first_best": 229,
+  "first_equal4": 221,
+  "first_cv": 228,
+  "n_best": 4,
+  "fresh_chosen": 421,
+  "fresh_equal4": 418,
+  "fresh_equal5": 414,
+  "fresh_best_possible": 427,
+  "fresh_best_shares": [
+   0.0,
+   0.3,
+   0.0,
+   0.7,
+   0.0
+  ],
+  "rank_on_fresh": 111,
+  "of": 1001,
+  "chosen_vs_equal4": {
+   "won": 10,
+   "lost": 7,
+   "domains": [
+    8,
+    5
+   ],
+   "p_tasks": 0.629,
+   "p_domains": 0.653
+  },
+  "chosen_vs_alt": {
+   "won": 38,
+   "lost": 11,
+   "domains": [
+    23,
+    7
+   ],
+   "p_tasks": 0.000142,
+   "p_domains": 0.00093
+  },
+  "chosen_vs_ins5": {
+   "won": 21,
+   "lost": 3,
+   "domains": [
+    17,
+    2
+   ],
+   "p_tasks": 0.000277,
+   "p_domains": 0.00047
+  },
+  "best_single_first": "add",
+  "fresh_single": {
+   "ff": 399,
+   "add": 395,
+   "cg": 389,
+   "cea": 373
+  }
+ }
+}

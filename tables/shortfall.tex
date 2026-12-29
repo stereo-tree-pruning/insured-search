@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{fresh tasks} & \multicolumn{3}{c}{first sample}\\\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+pool of heuristics & alternation & time slices & insured & alternation & time slices & insured\\\midrule
+hand-made, four & 394 ($-$24) & 418 & 403 ($-$15) & 208 ($-$13) & 221 & 220 ($-$1)\\
+hand-made, seven & 409 ($-$73) & 482 & 469 ($-$13) & 208 ($-$34) & 242 & 238 ($-$4)\\
+hand-made, four, preferred operators & 370 ($-$73) & 443 & 437 ($-$6) & 199 & -- & 226\\
+random projections, four & 181 & 158 ($-$23) & 174 ($-$7) & 98 & 90 ($-$8) & 96 ($-$2)\\
+written by a language model, four & 128 & 127 ($-$1) & 129 & 61 ($-$3) & 64 & 65\\
+\midrule largest shortfall & 73 (16\%) & 23 (13\%) & 15 (4\%) & 34 (14\%) & 8 (8\%) & 4 (2\%)\\
+\bottomrule
+\end{tabular}
